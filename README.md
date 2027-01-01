@@ -1,3 +1,5 @@
+[English](README.md) | [Português brasileiro](README.pt-BR.md)
+
 # Experimental Frontier Defense
 
 Branch made to expand Frontier Defense feature set by adding back cut content while respecting the vanilla defaults of the game.

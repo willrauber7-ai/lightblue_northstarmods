@@ -386,5 +386,11 @@ Clique em Sim se você concorda. Esta escolha pode ser alterada a qualquer momen
 		"MODE_MENU_UNKNOWN" "Desconhecido"
 		"MODE_MENU_SWITCH" "Filtrar"
 		"MODE_MENU_TITAN_ONLY" "Somente Titãs"
+		"max_players" "Máximo de jogadores"
+		"run_intro" "Introdução em nave de transporte"
+		"TEAMSWITCH_BUFFER" "A troca de equipe está em tempo de espera"
+		"TEAMSWITCH_DISABLED" "O modo atual não oferece troca de equipe"
+		"TEAMSWITCH_GAMEMODE" "Este modo não permite trocar de equipe"
+		"TEAMSWITCH_GAMEPLAY" "Não é possível trocar de equipe fora da fase de jogo"
 	}
 }
